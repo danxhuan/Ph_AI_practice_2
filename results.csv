@@ -1,0 +1,6 @@
+﻿experiment,iterations,seconds,last_train_reward,grasps,success,eval_reward
+baseline,1001,4584,1402.17,10/10,10/10,1508.22
+max_iters_500,500,2345,1235.89,10/10,8/10,1399.38
+box_target_strong,1001,4568,4468.33,10/10,10/10,1494.56
+qpos_strong,1001,3974,4519.44,0/10,0/10,106.87
+no_floor_collision_x10,1001,4459,1714.62,10/10,10/10,1509.18
